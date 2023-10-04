@@ -2,6 +2,8 @@ from flask import Flask, request,render_template
 import pickle
 
 
+import utils.transport
+import utils.session
 model = pickle.load(open("finalized_model.pkl","rb"))
 vector = pickle.load(open("vectorizer.pkl","rb"))
 
